@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand seed color, used for the adaptive launcher icon background and splash -->
+    <color name="launch_background_color">#FFFFFF</color>
+    <color name="ic_launcher_background">#1B4965</color>
+</resources>
